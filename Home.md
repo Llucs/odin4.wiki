@@ -90,19 +90,14 @@ Upon successful compilation, the `odin4` executable will be located in the `buil
 
 For users who prefer not to compile from source, pre-compiled binaries are available in the [releases section](https://github.com/Llucs/odin4/releases) of the GitHub repository.
 
-1.  **Download the latest release**: Visit the [releases page](https://github.com/Llucs/odin4/releases) and download the appropriate `.zip` file for your system (e.g., `odin4-linux-x86_64.zip`).
-2.  **Extract the archive**: Unzip the downloaded file.
+1.  **Download the latest release**: Visit the [releases page](https://github.com/Llucs/odin4/releases) and download the appropriate executable file for your system (e.g., `odin4-linux-x86_64`).
+2.  **Make the binary executable**: Ensure the downloaded file has execute permissions.
     ```shell
-    unzip odin4-linux-x86_64.zip
+    chmod +x odin4-linux-x86_64
     ```
-3.  **Make the binary executable**: Navigate to the extracted directory and make the `odin4` executable.
+3.  **Run odin4**: You can now run the tool directly.
     ```shell
-    cd odin4-linux-x86_64
-    chmod +x odin4
-    ```
-4.  **Run odin4**: You can now run the tool directly.
-    ```shell
-    ./odin4 -h
+    ./odin4-linux-x86_64 -h
     ```
 
 
