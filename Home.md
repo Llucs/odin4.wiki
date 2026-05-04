@@ -57,7 +57,7 @@ The tool is designed to be non-destructive and explicitly avoids high-risk opera
 
 ## Getting Started
 
-To use odin4, you will need to build it from source on your Linux system.
+To use odin4, you can either download a pre-compiled binary or build it from source on your Linux system.
 
 ### Dependencies
 
@@ -68,7 +68,7 @@ sudo apt-get update
 sudo apt-get install -y cmake ninja-build zip make pkg-config g++ libusb-1.0-0-dev libcrypto++-dev
 ```
 
-### Building from Source
+### Building from Source (Alternative)
 
 1.  **Clone the repository**:
     
@@ -85,6 +85,26 @@ sudo apt-get install -y cmake ninja-build zip make pkg-config g++ libusb-1.0-0-d
     ```
     
 Upon successful compilation, the `odin4` executable will be located in the `build/` directory.
+
+### Using Pre-compiled Binaries
+
+For users who prefer not to compile from source, pre-compiled binaries are available in the [releases section](https://github.com/Llucs/odin4/releases) of the GitHub repository.
+
+1.  **Download the latest release**: Visit the [releases page](https://github.com/Llucs/odin4/releases) and download the appropriate `.zip` file for your system (e.g., `odin4-linux-x86_64.zip`).
+2.  **Extract the archive**: Unzip the downloaded file.
+    ```shell
+    unzip odin4-linux-x86_64.zip
+    ```
+3.  **Make the binary executable**: Navigate to the extracted directory and make the `odin4` executable.
+    ```shell
+    cd odin4-linux-x86_64
+    chmod +x odin4
+    ```
+4.  **Run odin4**: You can now run the tool directly.
+    ```shell
+    ./odin4 -h
+    ```
+
 
 ## Usage
 
